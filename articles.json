@@ -49,13 +49,6 @@
     "published": "2026-09-24"
   },
   {
-    "title": "OpenClaw Skill开发赚钱：手把手写一个付费ClawHub技能",
-    "slug": "openclaw-skill-monetization",
-    "desc": "ClawHub不只是下载技能的地方——你也能在上面卖技能赚钱。本文从Skill结构拆解到skill_workshop发布全流程，教你开发一个能卖钱的OpenClaw技能，打开AI技能变现新渠道。",
-    "keywords": "OpenClaw Skill开发, ClawHub技能变现, Skill Workshop赚钱, 技能市场, AI技能出售",
-    "published": "2026-09-25"
-  },
-  {
     "title": "OpenClaw接入Claude API实战：用最强模型做自动化赚钱",
     "slug": "openclaw-claude-api-guide",
     "desc": "Claude是公认最擅长编程和推理的AI模型。本文详解OpenClaw接入Claude API的完整流程，对比DeepSeek的成本差异，教你用最强模型做高价值自动化任务，精准变现。",
@@ -175,13 +168,6 @@
     "published": "2026-10-19"
   },
   {
-    "title": "OpenClaw Skill开发赚钱：手把手写一个付费ClawHub技能",
-    "slug": "openclaw-skill-monetization",
-    "desc": "ClawHub不只是下载技能的地方——你也能在上面卖技能赚钱。本文从Skill结构拆解到skill_workshop发布全流程，教你开发一个能卖钱的OpenClaw技能，打开AI技能变现新渠道。",
-    "keywords": "OpenClaw Skill开发, ClawHub技能变现, Skill Workshop赚钱, 技能市场, AI技能出售",
-    "published": "2026-10-20"
-  },
-  {
     "title": "OpenClaw接入Claude API实战：用最强模型做自动化赚钱",
     "slug": "openclaw-claude-api-guide",
     "desc": "Claude是公认最擅长编程和推理的AI模型。本文详解OpenClaw接入Claude API的完整流程，对比DeepSeek的成本差异，教你用最强模型做高价值自动化任务，精准变现。",
@@ -236,5 +222,12 @@
     "desc": "一个Agent管10个号：用OpenClaw搭建自媒体矩阵系统，自动生成差异化内容、定时分发、数据汇总，做大规模的被动收入。",
     "keywords": "OpenClaw矩阵运营, 多账号管理, 自媒体矩阵, AI自动化运营, 批量账号",
     "published": "2026-12-30"
+  },
+  {
+    "title": "OpenClaw Skill开发赚钱：手把手写一个付费ClawHub技能",
+    "slug": "openclaw-skill-monetization",
+    "desc": "ClawHub不只是下载技能的地方——你也能在上面卖技能赚钱。本文从Skill结构拆解到skill_workshop发布全流程，教你开发一个能卖钱的OpenClaw技能，打开AI技能变现新渠道。",
+    "keywords": "OpenClaw Skill开发, ClawHub技能变现, Skill Workshop赚钱, 技能市场, AI技能出售",
+    "published": "2026-09-25"
   }
 ]
