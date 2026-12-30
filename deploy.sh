@@ -5,7 +5,7 @@
 
 set -e
 
-BLOG_DIR="/Users/apple/Desktop/seo-blog"
+BLOG_DIR="/Users/danielatuma/Documents/Code/openclaw-money-making-guide"
 cd "$BLOG_DIR"
 
 echo "=================================="
@@ -37,12 +37,12 @@ git add .
 git commit -m "📝 自动更新: $(date '+%Y-%m-%d %H:%M')"
 git push origin main 2>/dev/null || {
     echo "⚠️ 直连push失败，尝试gh..."
-    gh repo sync lijunfeng0623/openclaw-money-making-guide --force 2>/dev/null || {
+    gh repo sync atdan/openclaw-money-making-guide --force 2>/dev/null || {
         echo "⚠️ gh sync也失败，备用方案:"
-        git push https://x-access-token:$(gh auth token)@github.com/lijunfeng0623/openclaw-money-making-guide.git main 2>&1
+        git push https://x-access-token:$(gh auth token)@github.com/atdan/openclaw-money-making-guide.git main 2>&1
     }
 }
 
 echo "✅ 推送完成"
-echo "🏠 首页: https://lijunfeng0623.github.io/openclaw-money-making-guide/"
+echo "🏠 首页: https://atdan.github.io/openclaw-money-making-guide/"
 echo "=================================="
