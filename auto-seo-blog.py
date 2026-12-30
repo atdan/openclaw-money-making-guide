@@ -13,9 +13,9 @@ import hashlib
 from pathlib import Path
 
 # ========== 配置 ==========
-BLOG_DIR = "/Users/apple/Desktop/seo-blog"
-GITHUB_REPO = "lijunfeng0623/openclaw-money-making-guide"
-GITHUB_URL = "https://lijunfeng0623.github.io/openclaw-money-making-guide"
+BLOG_DIR = "/Users/danielatuma/Documents/Code/openclaw-money-making-guide"
+GITHUB_REPO = "atdan/openclaw-money-making-guide"
+GITHUB_URL = "https://atdan.github.io/openclaw-money-making-guide"
 SITEMAP_PATH = os.path.join(BLOG_DIR, "sitemap.xml")
 INDEX_PATH = os.path.join(BLOG_DIR, "index.html")
 ARTICLES_FILE = os.path.join(BLOG_DIR, "articles.json")
